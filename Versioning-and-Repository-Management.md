@@ -104,4 +104,5 @@ When a public release must be made, the master branch must be tagged, which also
 
 New features can be added to releases as “experimental versions” and should be noted with the SPECIAL_BUILD environment variable.
 These version will tag and branches off from tagged/branched release versions. Such experimental version should be treated separately from public API releases, not requiring the Major version number to be increased when the experimental feature is removed.
-Thus if upper management (not for this project) request a feature immediately, it can be introduced as experimental feature so when it is later removed, it will only costs the minor version bumped one extra time in the master branch to accommodate the special build version.
+
+> Thus if upper management (not for this project) request a feature immediately, it can be introduced as experimental feature so when it is later removed, it will only costs the minor version bumped one extra time in the master branch to accommodate the special build version.
